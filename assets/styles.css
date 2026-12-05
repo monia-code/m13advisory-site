@@ -602,3 +602,85 @@ strong{font-weight:500;color:var(--ink)}
 @media (max-width:640px){
   .hero-title .hero-turn{display:block}
 }
+
+/* ===== Five services and five pillars ===== */
+.offers{grid-template-columns:repeat(5,1fr)}
+.offer+.offer{border-left:1px solid var(--line)}
+.offer a{padding-left:clamp(12px,1.2vw,20px);padding-right:clamp(12px,1.2vw,20px)}
+.offer:first-child a{padding-left:0}
+.offer:last-child a{padding-right:0}
+.offer h3{font-size:clamp(20px,1.55vw,26px);min-height:3.6em;line-height:1.15}
+.offer-tag{font-size:clamp(16px,1.2vw,19px)}
+.offer-body{font-size:14.5px}
+
+.quintet{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.quintet li{padding:0 clamp(10px,1.2vw,20px)}
+.quintet li:first-child{padding-left:0}
+.quintet li:last-child{padding-right:0}
+.quintet li+li{border-left:1px solid var(--line)}
+.quintet h2{font-size:clamp(20px,1.7vw,28px);font-weight:400;margin:0 0 12px;line-height:1.15}
+.quintet p{color:var(--muted);margin:0;font-size:14.5px;line-height:1.5;max-width:none}
+
+.toc.toc-5 ol{grid-template-columns:repeat(5,1fr)}
+
+@media (max-width:1200px){
+  .offers,.quintet{grid-template-columns:repeat(6,1fr)}
+  .offers .offer:nth-child(-n+3),
+  .quintet li:nth-child(-n+3){grid-column:span 2}
+  .offers .offer:nth-child(4),
+  .quintet li:nth-child(4){grid-column:2 / span 2}
+  .offers .offer:nth-child(5),
+  .quintet li:nth-child(5){grid-column:4 / span 2}
+
+  .offer+.offer,.quintet li+li{border-left:0}
+  .offers .offer:nth-child(2),
+  .offers .offer:nth-child(3),
+  .offers .offer:nth-child(5),
+  .quintet li:nth-child(2),
+  .quintet li:nth-child(3),
+  .quintet li:nth-child(5){border-left:1px solid var(--line)}
+  .offers .offer:nth-child(n+4),
+  .quintet li:nth-child(n+4){border-top:1px solid var(--line)}
+
+  .offer a,.offer:first-child a,.offer:last-child a,
+  .offer:nth-child(odd) a,.offer:nth-child(even) a{padding:32px 20px}
+  .offers .offer:nth-child(1) a{padding-left:0}
+  .offers .offer:nth-child(3) a{padding-right:0}
+  .offer h3{min-height:2.4em;font-size:clamp(24px,2vw,30px)}
+  .quintet li,.quintet li:first-child,.quintet li:last-child{padding:32px 20px}
+  .quintet li:nth-child(1),.quintet li:nth-child(4){padding-left:0}
+  .quintet li:nth-child(3),.quintet li:nth-child(5){padding-right:0}
+  .quintet h2{min-height:0}
+}
+@media (max-width:640px){
+  .offers,.quintet{grid-template-columns:1fr}
+  .offers .offer,
+  .offers .offer:nth-child(-n+3),
+  .offers .offer:nth-child(4),
+  .offers .offer:nth-child(5),
+  .quintet li,
+  .quintet li:nth-child(-n+3),
+  .quintet li:nth-child(4),
+  .quintet li:nth-child(5){grid-column:auto;border-left:0}
+  .offer+.offer,
+  .offers .offer:nth-child(2),
+  .offers .offer:nth-child(3),
+  .offers .offer:nth-child(5),
+  .offers .offer:nth-child(n+4),
+  .quintet li+li,
+  .quintet li:nth-child(2),
+  .quintet li:nth-child(3),
+  .quintet li:nth-child(5),
+  .quintet li:nth-child(n+4){border-left:0;border-top:1px solid var(--line)}
+  .offer a,.offer:first-child a,.offer:last-child a,
+  .offer:nth-child(odd) a,.offer:nth-child(even) a,
+  .offers .offer:nth-child(1) a,.offers .offer:nth-child(3) a{padding:28px 0}
+  .offer h3{min-height:0;font-size:clamp(26px,7vw,32px)}
+  .quintet li,.quintet li:first-child,.quintet li:last-child,
+  .quintet li:nth-child(1),.quintet li:nth-child(3),
+  .quintet li:nth-child(4),.quintet li:nth-child(5){padding:28px 0}
+  .quintet li:first-child{padding-top:0;border-top:0}
+  .quintet li:last-child{padding-bottom:0}
+  .quintet p{font-size:16px}
+  .toc.toc-5 ol{grid-template-columns:1fr}
+}
