@@ -234,15 +234,15 @@ strong{font-weight:500;color:var(--ink)}
 .step p{font-size:15px;margin:0;color:var(--on-dark-mute)}
 
 /* Stats */
-.stats{list-style:none;padding:0;margin:clamp(80px,9vw,130px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stats{list-style:none;padding:0;margin:clamp(80px,9vw,130px) 0 0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
 .dark .stats{border-top-color:var(--line-d)}
-.stats li{padding:36px 28px 0 0}
-.stats li+li{padding-left:28px;border-left:1px solid var(--line)}
+.stats li{padding:36px 16px 0 0}
+.stats li+li{padding-left:16px;border-left:1px solid var(--line)}
 .dark .stats li+li{border-left-color:var(--line-d)}
-.stats h3{font-size:clamp(28px,2.6vw,38px);font-weight:300;margin-bottom:14px}
+.stats h3{font-size:clamp(22px,1.7vw,30px);line-height:1.12;font-weight:300;margin-bottom:14px}
 .stats li:first-child h3{color:var(--accent-ink)}
 .dark .stats li:first-child h3{color:var(--accent)}
-.stats p{font-size:15px;color:var(--muted);margin:0}
+.stats p{font-size:14px;line-height:1.45;color:var(--muted);margin:0}
 .dark .stats p{color:var(--on-dark-mute)}
 
 /* Philosophy */
@@ -347,11 +347,11 @@ strong{font-weight:500;color:var(--ink)}
   .pillars li:nth-child(even){padding-left:28px;border-left:1px solid var(--line)}
   .pillars li:last-child{grid-column:span 2}
   .steps{grid-template-columns:repeat(2,1fr);row-gap:56px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .stats li,.stats li+li{padding:32px 24px 32px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats li,.stats li+li{padding:32px 20px 32px 0;border-left:0;border-bottom:1px solid var(--line)}
   .dark .stats li{border-bottom-color:var(--line-d)}
-  .stats li:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}
-  .dark .stats li:nth-child(even){border-left-color:var(--line-d)}
+  .stats li:not(:nth-child(3n+1)){padding-left:20px;border-left:1px solid var(--line)}
+  .dark .stats li:not(:nth-child(3n+1)){border-left-color:var(--line-d)}
   .toc ol{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:960px){
@@ -410,7 +410,7 @@ strong{font-weight:500;color:var(--ink)}
   .svc-index:hover .idx-row{opacity:1}
   .beyond-title{font-size:clamp(58px,17vw,92px)}
   .pillars,.stats{grid-template-columns:1fr}
-  .pillars li,.pillars li+li,.pillars li:nth-child(even),.stats li,.stats li+li,.stats li:nth-child(even){padding:28px 0;border-left:0}
+  .pillars li,.pillars li+li,.pillars li:nth-child(even),.stats li,.stats li+li,.stats li:nth-child(even),.stats li:not(:nth-child(3n+1)){padding:28px 0;border-left:0}
   .pillars li:last-child{grid-column:auto}
   .steps{grid-template-columns:1fr;row-gap:44px}
   .ticks{grid-template-columns:1fr}
@@ -454,9 +454,9 @@ strong{font-weight:500;color:var(--ink)}
 
 .proof{list-style:none;margin:0;padding:0;width:100%}
 .proof li{padding:0}
-.proof-line{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(20px,2.15vw,30px);line-height:1.3;letter-spacing:-.012em;color:var(--on-dark);text-transform:none}
+.proof-line{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(18px,1.85vw,26px);line-height:1.3;letter-spacing:-.012em;color:var(--on-dark);text-transform:none}
 .proof-dot{color:var(--accent-soft);padding:0 .55em;font-weight:300}
-.hero-foot .proof-line{font:300 clamp(20px,2.15vw,30px)/1.3 var(--serif);letter-spacing:-.012em;text-transform:none;color:var(--on-dark)}
+.hero-foot .proof-line{font:300 clamp(18px,1.85vw,26px)/1.3 var(--serif);letter-spacing:-.012em;text-transform:none;color:var(--on-dark)}
 
 .offers-sec{border-bottom:1px solid var(--line)}
 .offers-head{margin-bottom:clamp(48px,6vw,88px)}
@@ -507,7 +507,7 @@ strong{font-weight:500;color:var(--ink)}
 .contact-fr .fr{color:var(--accent-ink)}
 
 @media (max-width:960px){
-  .proof-line,.hero-foot .proof-line{font-size:clamp(20px,4.2vw,26px)}
+  .proof-line,.hero-foot .proof-line{font-size:clamp(18px,4.2vw,24px)}
   .offers{grid-template-columns:1fr}
   .offer+.offer{border-left:0}
   .offer a,.offer:first-child a,.offer:last-child a{padding:36px 0}
