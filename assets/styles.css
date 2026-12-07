@@ -684,3 +684,9 @@ strong{font-weight:500;color:var(--ink)}
   .quintet p{font-size:16px}
   .toc.toc-5 ol{grid-template-columns:1fr}
 }
+
+/* Qualifying contact form */
+.form-note{margin:16px 0 0;font-size:14.5px;line-height:1.55;color:var(--muted);letter-spacing:0;text-transform:none;font-weight:300}
+@media (max-width:1100px){
+  .site-nav a.nav-cta{padding:13px 16px;letter-spacing:.14em;font-size:10.5px}
+}
