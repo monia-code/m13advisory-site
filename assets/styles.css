@@ -2,7 +2,7 @@
 :root{
   --ivory:#F8F5EF; --paper:#FFFFFF; --sand:#EFEADF; --line:#E2DBCD; --line-d:#34343A;
   --ink:#151515; --charcoal:#2A2A2A; --muted:#6E6A63;
-  --accent:#1FB5A8; --accent-ink:#128278; --accent-soft:#7FD8CF;
+  --accent:#0C768E; --accent-ink:#095B6E; --accent-soft:#6EB3C2;
   --dark:#1C1C1F; --dark-2:#232327; --on-dark:#EDE9E1; --on-dark-mute:#A19D95;
   --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -703,3 +703,25 @@ blockquote.motto em{font-style:italic;color:var(--accent-ink);font-weight:300}
   blockquote.motto p{line-height:1.22}
   .motto-mark{margin-bottom:22px}
 }
+
+/* Header logo in the M13 Advisory logo colours */
+.brand .bm-m, .brand .bm-frame, .brand .bw-m { color: inherit; }
+.site-header.scrolled .brand .bm-m, .site-header.scrolled .brand .bw-m,
+.light-hero .site-header .brand .bm-m, .light-hero .site-header .brand .bw-m,
+.menu-open .site-header .brand .bm-m, .menu-open .site-header .brand .bw-m { color:#102538; fill:#102538; }
+.site-header.scrolled .brand .bm-frame, .light-hero .site-header .brand .bm-frame, .menu-open .site-header .brand .bm-frame { stroke:#102538; }
+.site-header.scrolled .brand .brand-word, .light-hero .site-header .brand .brand-word, .menu-open .site-header .brand .brand-word { color:#102538; }
+.brand .bm-13 { fill:#0C768E; }
+.brand .bw-13 { color:#0C768E; }
+.has-dark-hero .site-header:not(.scrolled) .brand .bm-13 { fill:#2DA8BF; }
+.has-dark-hero .site-header:not(.scrolled) .brand .bw-13 { color:#2DA8BF; }
+.menu-open .has-dark-hero .site-header .brand .bm-13 { fill:#0C768E !important; }
+.menu-open .has-dark-hero .site-header .brand .bw-13 { color:#0C768E !important; }
+.brand .bw-m, .brand .bw-13 { opacity:1; }
+
+/* Blue-teal accents on dark backgrounds: lighter tint so small details stay sharp */
+.dark .eyebrow::before, .dark .pf-rule, .dark .btn-ghost::after, .scroll-cue::after,
+.site-footer .footer-fr .fr::before { background:#2DA8BF; }
+.dark .num, .dark .role, .dark .stats li:first-child h3,
+.site-footer .sep, .site-footer .footer-services .dot, .site-footer .footer-wa svg, .site-footer .socials a svg { color:#2DA8BF; }
+.site-footer .footer-nav a:hover, .site-footer .socials a:hover { color:#2DA8BF; }
